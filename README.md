@@ -7,6 +7,21 @@ A comprehensive SwiftUI animation & component library — **33 ready-to-use comp
 [![SPM](https://img.shields.io/badge/SPM-Compatible-green.svg)]()
 [![License](https://img.shields.io/badge/License-MIT-lightgray.svg)]()
 
+## Screenshots
+
+<p align="center">
+  <img src="Screenshots/01_home.png" width="180" alt="Home" />
+  <img src="Screenshots/02_animations.png" width="180" alt="Animations" />
+  <img src="Screenshots/04_loading.png" width="180" alt="Loading" />
+  <img src="Screenshots/05_buttons.png" width="180" alt="Buttons" />
+</p>
+<p align="center">
+  <img src="Screenshots/06_cards.png" width="180" alt="Cards" />
+  <img src="Screenshots/07_gestures.png" width="180" alt="Gestures" />
+  <img src="Screenshots/08_particles.png" width="180" alt="Particles" />
+  <img src="Screenshots/03_transitions.png" width="180" alt="Transitions" />
+</p>
+
 ## Installation
 
 ### Swift Package Manager
@@ -55,6 +70,8 @@ Image(systemName: "cloud.fill")
 
 ### Animations (10)
 
+<img src="Screenshots/02_animations.png" width="250" align="right" alt="Animations" />
+
 | Component | Usage | Description |
 |-----------|-------|-------------|
 | **PulseEffect** | `.pulseEffect()` | Continuous pulsing scale & opacity |
@@ -68,7 +85,11 @@ Image(systemName: "cloud.fill")
 | **SpringEffect** | `.springEffect(trigger:)` | Configurable spring bounce |
 | **MorphingShape** | `MorphingShape()` | Shape morphing between paths |
 
+<br clear="both" />
+
 ### Transitions (6)
+
+<img src="Screenshots/03_transitions.png" width="250" align="right" alt="Transitions" />
 
 | Component | Usage | Description |
 |-----------|-------|-------------|
@@ -79,7 +100,11 @@ Image(systemName: "cloud.fill")
 | **RotateTransition** | `.transition(.motionRotate(degrees: 90))` | Rotation with fade |
 | **CurtainTransition** | `.transition(.curtain())` | Split-screen curtain reveal |
 
+<br clear="both" />
+
 ### Loading Indicators (5)
+
+<img src="Screenshots/04_loading.png" width="250" align="right" alt="Loading" />
 
 | Component | Usage | Description |
 |-----------|-------|-------------|
@@ -89,7 +114,11 @@ Image(systemName: "cloud.fill")
 | **PulseLoader** | `PulseLoader()` | Expanding concentric rings |
 | **SkeletonView** | `.skeleton(isLoading: true)` | Shimmer skeleton placeholder |
 
+<br clear="both" />
+
 ### Buttons (4)
+
+<img src="Screenshots/05_buttons.png" width="250" align="right" alt="Buttons" />
 
 | Component | Usage | Description |
 |-----------|-------|-------------|
@@ -98,7 +127,11 @@ Image(systemName: "cloud.fill")
 | **LiquidButton** | `LiquidButton("Tap")` | Organic blob-shaped button |
 | **NeumorphicButton** | `.buttonStyle(NeumorphicButton())` | Soft UI dual-shadow button |
 
+<br clear="both" />
+
 ### Cards (4)
+
+<img src="Screenshots/06_cards.png" width="250" align="right" alt="Cards" />
 
 | Component | Usage | Description |
 |-----------|-------|-------------|
@@ -107,7 +140,11 @@ Image(systemName: "cloud.fill")
 | **ExpandableCard** | `ExpandableCard(isExpanded:)` | Tap to expand with matched geometry |
 | **GlassmorphismCard** | `GlassmorphismCard { ... }` | Frosted glass material card |
 
+<br clear="both" />
+
 ### Gestures (4)
+
+<img src="Screenshots/07_gestures.png" width="250" align="right" alt="Gestures" />
 
 | Component | Usage | Description |
 |-----------|-------|-------------|
@@ -116,13 +153,19 @@ Image(systemName: "cloud.fill")
 | **PinchZoomView** | `PinchZoomView { ... }` | Pinch-to-zoom container |
 | **LongPressRing** | `LongPressRing(onComplete:)` | Circular progress on hold |
 
+<br clear="both" />
+
 ### Particles (3)
+
+<img src="Screenshots/08_particles.png" width="250" align="right" alt="Particles" />
 
 | Component | Usage | Description |
 |-----------|-------|-------------|
 | **ConfettiView** | `.confetti(trigger:)` | Celebration confetti burst |
 | **SnowfallView** | `.snowfall()` | Continuous falling snowflakes |
 | **FireworksView** | `.fireworks(trigger:)` | Firework explosion particles |
+
+<br clear="both" />
 
 ## Detailed Usage
 
@@ -221,6 +264,15 @@ withAnimation(.motionGentle) { ... }
 withAnimation(.motionQuick) { ... }
 withAnimation(.motionSpring(response: 0.4, damping: 0.6)) { ... }
 ```
+
+## Demo App
+
+A full demo app is included in `Examples/SwiftMotionDemo/`. To run it:
+
+1. Open `Examples/SwiftMotionDemo/` in terminal
+2. Run `xcodegen generate`
+3. Open `SwiftMotionDemo.xcodeproj`
+4. Build and run on a simulator
 
 ## Requirements
 

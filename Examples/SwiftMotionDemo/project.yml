@@ -1,0 +1,24 @@
+name: SwiftMotionDemo
+options:
+  bundleIdPrefix: com.navjot.swiftmotion
+  deploymentTarget:
+    iOS: "16.0"
+packages:
+  SwiftMotion:
+    path: ../..
+targets:
+  SwiftMotionDemo:
+    type: application
+    platform: iOS
+    sources: [Sources]
+    dependencies:
+      - package: SwiftMotion
+    settings:
+      base:
+        GENERATE_INFOPLIST_FILE: true
+        INFOPLIST_KEY_UIApplicationSceneManifest_Generation: true
+        INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents: true
+        INFOPLIST_KEY_UILaunchScreen_Generation: true
+        INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad: "UIInterfaceOrientationPortrait"
+        INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone: "UIInterfaceOrientationPortrait"
+        CODE_SIGNING_ALLOWED: false
